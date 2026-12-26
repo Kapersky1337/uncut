@@ -359,8 +359,13 @@ function tab(text: boolean) {
   )
   if (!text) paint = plot(map, finding)
 }
-button('text').onclick = () => tab(true)
-button('sound').onclick = () => tab(false)
+function selectMode(text: boolean) {
+  tab(text)
+  if (location.protocol === 'https:') history.replaceState(null, '', text ? '#quote' : '#clip')
+}
+button('text').onclick = () => selectMode(true)
+button('sound').onclick = () => selectMode(false)
+window.addEventListener('hashchange', () => tab(location.hash === '#quote'))
 window.addEventListener('pagehide', stop)
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') stop()
@@ -369,3 +374,4 @@ window.addEventListener('resize', () => {
   if (mode === 'audio') paint = plot(map, finding)
 })
 sample(false)
+if (location.hash === '#quote') tab(true)

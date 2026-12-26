@@ -2,7 +2,7 @@
 
 **Hear what got cut from a clip. See the words missing from a quote.** By [Zeel Patel](https://github.com/Kapersky1337).
 
-[Open the interactive demo](https://kapersky1337.github.io/uncut/) · [Inspect the text benchmark](engine/README.md) · [Inspect the audio tests](qa/stress.mjs)
+[Try a clip](https://kapersky1337.github.io/uncut/) · [Try a quote](https://kapersky1337.github.io/uncut/#quote) · [Inspect the text benchmark](engine/README.md) · [Inspect the audio tests](qa/stress.mjs)
 
 [![Uncut maps a 7.38-second test edit onto a 17.11-second NASA recording. Two gaps total 9.73 seconds.](docs/preview.png)](https://kapersky1337.github.io/uncut/)
 
