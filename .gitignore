@@ -1,0 +1,9 @@
+node_modules/
+dist/
+engine/qa/
+__pycache__/
+*.log
+.DS_Store
+qa/*.png
+qa/pw/
+qa/coded.mp3

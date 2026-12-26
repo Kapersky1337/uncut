@@ -1,0 +1,42 @@
+{
+  "seed": 1834051,
+  "tolerance": 0.085,
+  "tests": [
+    {
+      "seconds": 0.65,
+      "noise": 0,
+      "trials": 50,
+      "exact": 50,
+      "mapped": 150,
+      "pieces": 150,
+      "crossMatches": 0
+    },
+    {
+      "seconds": 1.35,
+      "noise": 0,
+      "trials": 50,
+      "exact": 49,
+      "mapped": 148,
+      "pieces": 150,
+      "crossMatches": 0
+    },
+    {
+      "seconds": 2.65,
+      "noise": 0,
+      "trials": 50,
+      "exact": 50,
+      "mapped": 150,
+      "pieces": 150,
+      "crossMatches": 0
+    },
+    {
+      "seconds": 2.65,
+      "noise": 0.009,
+      "trials": 50,
+      "exact": 50,
+      "mapped": 150,
+      "pieces": 150,
+      "crossMatches": 0
+    }
+  ]
+}

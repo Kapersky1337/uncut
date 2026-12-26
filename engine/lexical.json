@@ -1,0 +1,20 @@
+{
+  "method": "BM25",
+  "postHoc": true,
+  "k1": 1.2,
+  "b": 0.75,
+  "count": 1965,
+  "top1": 1867,
+  "top5": 1949,
+  "abstain": 0,
+  "top1Comparisons": {
+    "both": 1865,
+    "uncutOnly": 95,
+    "bm25Only": 2,
+    "neither": 3
+  },
+  "sourceWithheldReturns": {
+    "queries": 500,
+    "bm25": 500
+  }
+}

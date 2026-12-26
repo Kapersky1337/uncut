@@ -1,0 +1,10 @@
+# Uncut evaluation plan
+
+Freeze the matcher before looking at retrieval results. Use [QUOTUS](https://snap.stanford.edu/quotus/), the real 2015 political quotation corpus by Niculae, Suen, Zhang, Danescu-Niculescu-Mizil and Leskovec. Its machine-derived alignments are a reference, not human verification. Keep all source text and publisher metadata outside distributed artifacts.
+
+* Deterministically shuffle transcript IDs (sorted, seeded xorshift32, seed 20261226). Take the longest prefix fitting 200,000 original whitespace-delimited words. Include all speakers, all topics and all indexed transcripts, including transcripts without any eligible query.
+* Evaluate every unique (source ID, original quote text) from this subset with 10–100 whitespace-delimited words, counting each variant once regardless of syndication. Never use alignment annotations, publisher IDs or titles to retrieve. Repeat the main metric for the subset where the normalized exact baseline cannot locate the designated source.
+* Compare a literal case-sensitive substring baseline, a case-insensitive word-token sequence baseline and Uncut on the same indexed text. Break ties in shuffled order. Measure top-1 transcript accuracy, abstentions and retrieval time without network or disk IO. Compare the returned word spans' source positions to Stanford's aligned nonnegative word indices. A wrong or missing source scores zero overlap.
+* As a stress check, take up to 500 shuffled queries whose labeled source was withheld. Report matches as candidate returns, not definitive false positives, because a speech can repeat phrases from another speech.
+* Generate separate controls using two eight-word runs in each indexed transcript with enough words. Skip eight intervening words, then reverse the two fragments in a second condition. A third condition substitutes one word in a continuous 17-word fragment. Check the selected passage and boundary character offsets. Controls test prescribed operations and are separate from the naturally occurring quotes.
+* Report failures and limitations. Do not tune the matcher against these results.

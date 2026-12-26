@@ -1,0 +1,23 @@
+{
+  "name": "uncut-research",
+  "private": true,
+  "version": "0.1.0",
+  "author": "Zeel Patel",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "npm run build && node --test engine/index.test.mjs && node qa/audio.mjs && node qa/web.mjs",
+    "pages": "npm run build && node -e \"require('node:fs').copyFileSync('dist/index.html','docs/index.html')\""
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "esbuild": "0.28.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "playwright": "1.66.1"
+  },
+  "allowScripts": {
+    "esbuild": true,
+    "@parcel/watcher": true
+  }
+}

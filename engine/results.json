@@ -1,0 +1,87 @@
+{
+  "corpus": {
+    "seed": 20261226,
+    "collection": 4525,
+    "indexed": 62,
+    "words": 198666,
+    "distinctQuotedSources": 54
+  },
+  "real": {
+    "count": 1965,
+    "all": {
+      "literal": {
+        "top1": 91,
+        "abstain": 1874,
+        "wrong": 0
+      },
+      "normalized": {
+        "top1": 1054,
+        "abstain": 910,
+        "wrong": 1
+      },
+      "uncut": {
+        "top1": 1960,
+        "abstain": 1,
+        "wrong": 4
+      }
+    },
+    "top5": 1963,
+    "multiple": 87,
+    "tied": 2,
+    "uniqueTop": 1960,
+    "nonContiguous": {
+      "count": 910,
+      "edited": {
+        "literal": {
+          "top1": 0,
+          "abstain": 910,
+          "wrong": 0
+        },
+        "normalized": {
+          "top1": 0,
+          "abstain": 910,
+          "wrong": 0
+        },
+        "uncut": {
+          "top1": 906,
+          "abstain": 1,
+          "wrong": 3
+        }
+      }
+    },
+    "alignedCases": 1965,
+    "meanSourceWordF1": 0.98467
+  },
+  "sourceWithheldReturns": {
+    "queries": 500,
+    "literal": 0,
+    "normalized": 0,
+    "uncut": 19
+  },
+  "generated": {
+    "casesPerOperation": 62,
+    "omission": 62,
+    "reversal": 62,
+    "replacement": 62
+  },
+  "timingMs": {
+    "node": "v24.15.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "compile": 103,
+    "queries": {
+      "literal": {
+        "p50": 0.383,
+        "p95": 0.602
+      },
+      "normalized": {
+        "p50": 0.476,
+        "p95": 0.735
+      },
+      "uncut": {
+        "p50": 0.216,
+        "p95": 1.913
+      }
+    }
+  }
+}
